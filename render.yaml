@@ -1,0 +1,6 @@
+services:
+  - type: web
+    runtime: static
+    name: kutlwisiso-mzaca-profile
+    buildCommand: echo "Static portfolio ready"
+    staticPublishPath: ./BS-portfolio
